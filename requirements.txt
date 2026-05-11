@@ -1,0 +1,6 @@
+# Core dependencies
+mcp>=1.27.0                    # MCP framework for Terraform server
+google-genai>=2.0.0            # Google Gemini API for code generation
+python-dotenv>=1.1.0           # Environment variable management
+python-hcl2>=8.1.0             # HCL2 parsing for Terraform
+requests>=2.33.0               # HTTP library for API calls
